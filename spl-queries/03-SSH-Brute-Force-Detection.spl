@@ -1,0 +1,5 @@
+index=* sourcetype=auth "Failed password"
+| bin _time span=5m
+| stats count as Failed_attempts by _time src_ip user
+| where Failed_attempts >= 5
+| sort - Failed_attempts

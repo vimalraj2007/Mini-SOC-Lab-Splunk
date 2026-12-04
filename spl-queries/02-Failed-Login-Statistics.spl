@@ -1,0 +1,3 @@
+index=* sourcetype=auth "Failed password"
+| stats count as Failed_attempts by src_ip user
+| sort - Failed_attempts
