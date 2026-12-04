@@ -273,6 +273,6 @@ All attack simulations and security testing should only be performed on systems 
 
 Cybersecurity Enthusiast | Aspiring SOC Analyst
 
-GitHub: [Add your GitHub profile]
+GitHub: [(https://github.com/vimalraj2007)]
 
 Project Focus: Blue Team | SOC Operations | SIEM | Detection Engineering
